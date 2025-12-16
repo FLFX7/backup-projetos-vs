@@ -1,0 +1,50 @@
+/* Estilo para o corpo */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Estilo da tabela */
+table {
+    width: 90%;
+    max-width: 840px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    border: 1px dotted black;
+}
+
+/* Estilo para o cabeçalho */
+table thead {
+    background-color: darkslategray;
+    color: #fefefe;
+}
+
+table th {
+    min-width: 80px;
+    max-width: 120px;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+table td {
+    text-align: center;
+    padding: 8px;
+    border: 1px solid black;
+}
+
+/* Alinhamento da coluna "Nome" à esquerda */
+tbody td:first-child {
+    text-align: left;
+}
+
+/* Estilo da legenda */
+caption {
+    caption-side: bottom;
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+/* Efeito hover nas linhas do corpo */
+tbody tr:hover {
+    background-color: #f2f2f2;
+}

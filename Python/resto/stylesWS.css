@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 2rem;
+}
+
+.list-container {
+    display: flex;
+    gap: 2rem;
+    justify-content: space-between;
+}
+
+.desired-items, .purchased-items {
+    flex: 1;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #444;
+    margin-bottom: 1rem;
+}
+
+.add-item {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+input {
+    padding: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#itemInput {
+    flex: 1;
+}
+
+#quantityInput {
+    width: 80px;
+}
+
+button {
+    padding: 0.5rem 1rem;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+.list {
+    list-style: none;
+}
+
+.list li {
+    padding: 0.8rem;
+    margin: 0.5rem 0;
+    background: #f8f8f8;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.list li:hover {
+    background: #eee;
+}
+
+.quantity-badge {
+    background: #4CAF50;
+    color: white;
+    padding: 0.2rem 0.5rem;
+    border-radius: 12px;
+    font-size: 0.9em;
+}
+
+@media (max-width: 768px) {
+    .list-container {
+        flex-direction: column;
+    }
+    
+    .add-item {
+        flex-wrap: wrap;
+    }
+    
+    #itemInput, #quantityInput {
+        flex: 1;
+    }
+}

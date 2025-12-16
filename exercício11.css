@@ -1,0 +1,14 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1, h2{
+text-decoration: underline;
+text-decoration-color: inherit;
+text-decoration-thickness: 5px ;
+text-decoration-style: solid ;
+}
+
+article p:first-of-type::first-letter {
+font-size: 32px;
+}

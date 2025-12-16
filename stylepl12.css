@@ -1,0 +1,58 @@
+body {
+/*back ground*/
+margin: 0;
+font-family: Georgia, 'Times New Roman', Times, serif;
+
+
+}
+
+main > * {
+
+padding: 10px 50px; /*margin: 20px auto;*/
+
+}
+
+h1 {
+color: purple;
+font-size: 32x;
+text-transform: uppercase;
+text-decoration: overline underline solid purple;
+}
+
+h2{
+
+    color: purple;
+    font-size: 24 px;
+    text-transform: uppercase;
+
+}
+
+p, li {
+    text-align: justify;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+/*header [id=cabecalho]*/
+#cabeçalho {
+
+display:flex;
+flex-wrap: wrap;
+align-items: center;
+justify-content: space-around;
+
+background-color: wheat;
+padding: 10px;
+
+}
+
+#secao-associados > div {
+
+    display: grid;
+    height: 100px;
+
+
+}
+

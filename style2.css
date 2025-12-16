@@ -1,0 +1,66 @@
+* {
+font-family: 'Lucida Sans';
+
+}
+
+
+
+
+img.logo{
+    width: 300x;
+}
+
+.navbar {
+    float: right;
+
+}
+
+.navbar li {
+    list-style-type: none;
+    display: inline;
+    padding: 5px;
+}
+
+.navbar li a {
+ color: black;
+ text-decoration: none;
+ font-variant: small-caps;
+
+}
+
+.navbar li a:hover {
+color: gray;
+text-decoration:underline;
+
+}
+
+main{
+background-color: antiquewhite;
+width: 80%;
+margin: 50px auto 50px auto;
+padding: 20px 50px;
+
+}
+table{
+margin: 0 auto;
+
+}
+
+table> caption {
+font-size: 12px;    
+color:blueviolet;
+caption-side: bottom;
+
+}
+
+table th{
+    background-color: aliceblue;
+    padding: 10px;
+}
+
+table th,
+table td {
+
+    text-align: center;
+}
+
